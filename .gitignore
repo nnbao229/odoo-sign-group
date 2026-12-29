@@ -23,3 +23,5 @@ data/private/
 *.onnx
 *.gguf
 *.ckpt
+
+.vs/
